@@ -1,4 +1,4 @@
-Chào mừng đến với trang wiki của OpenCPS (Open Core Public Services)
+Chào mừng đến với trang wiki của CalculatorMT 
 
 Trước khi bắt đầu, mời bạn tham khảo Bộ qui tắc ứng xử: [[Code of Conduct]]
 
