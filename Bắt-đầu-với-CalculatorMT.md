@@ -1,0 +1,2 @@
+* Phần mềm CalculatorMT là phần mềm máy tính đơn giản với các chức năng tính toán cơ bản nhất. Được xây dựng với ý tưởng hoàn toàn mới để tạo ra sự khác biệt về tính năng đối với các sản phẩm cùng loại.Bằng cách sử dụng hệ kí pháp Balan.
+*CalculatorMT được phát triển theo mô hình 2 lớp. Presentation Layer và Business Logic Layer
