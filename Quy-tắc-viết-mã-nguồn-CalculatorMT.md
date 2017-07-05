@@ -1,0 +1,2 @@
+* Các thành phần giao diện được đặt trong thư mục CalculatorMT/Calculator/src/calculatormt,  đây là tầng giao diện.
+* Các thành phần xử lý được đặt trong thư mục CalculatorMT/Calculator/src/calculatormt/Balan/, đây là tầng xử lý logic
