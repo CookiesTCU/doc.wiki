@@ -10,7 +10,7 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 
 ## Thông tin phát hành
 1. [[CalculatorMT-1.8-Release-Notes]]
-1. [[CalculatorMT-1.7-Release-Notes]]
+1. [[CalculatorMT-2.0-Release-Notes]]
 
 ## Nội dung
 1. [[Bắt đầu với CalculatorMT]]
