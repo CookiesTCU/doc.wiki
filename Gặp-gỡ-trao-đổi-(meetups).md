@@ -8,6 +8,8 @@ Nhóm phân ra thành 2 phần:
 *Phát triển giao diện:
 1.Bùi Lý Hải Đăng  haidangaten@hotmail.com
 2.Trương Hoàng Uyên
+
+
 ******5/6/2017******
 >tranhieukk> (master) phân bổ các phần mã nguồn phần mềm,phân bổ các chức năng tính toán từ cơ bản đến nâng cao.Khi đã viết xong,các thành viên tiến hành đưa lên github mã nguồn đầu tiên. 
 ******25/5/2017******
