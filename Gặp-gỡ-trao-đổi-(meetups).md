@@ -28,7 +28,8 @@ Họp nhóm cộng đồng với sự tham gia của các thành viên đến t�
 
 Thảo luận về kiến trúc CalculatorMT, cách thức tổ chức dự án và phân chia nhánh trên Github.>tranhieukk > xây dựng lộ trình phát triển sản phẩm với các chức năng được yêu cầu;>haidangaten> và >truonghoanguyen>  tìm hiểu cách thức lập team trên github, tìm hiểu tạo lập trang fanpage.  
 
-**** 10/5/2017****
+
+****** 10/5/2017******
 
 Các thành viên:Trần Trung Hiếu,Bùi Lý Hải Đăng,Trương Hoàng Uyên
 Ra quyết định thành lập nhóm, tiến hành tìm kiếm cách thức xây dựng phần mềm dựa trên ngôn ngữ Java
