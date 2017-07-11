@@ -1,5 +1,6 @@
 ******26/6/2017******
 Họp nhóm tiến hành tạo ra fanpage,các trang wiki,các trang doc 
+
 ******11/6/2017******
 Tiến hành họp nhóm để xây dựng lại phần mềm theo mô hình 3 lớp:BLL,GUI,DAL.Các thành viên tổ chức mã nguồn theo ý kiến đã thảo luận,sau đó đưa lên github
 Địa điểm:Pusy Coffee
