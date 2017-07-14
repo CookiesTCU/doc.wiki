@@ -11,7 +11,7 @@
 
 
 # Download
-* link
+* https://github.com/CookiesTCU/CalculatorMT/releases/tag/1.8
 
 # Report bugs
-* link
+* https://github.com/CookiesTCU/CalculatorMT/issues
