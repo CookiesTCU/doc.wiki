@@ -49,5 +49,5 @@ Ví dụ : tạo 1 class Student lưu trữ các dữ liệu về tên, ngày si
 #### 3. Data Layer (DAL) : Phần này không được thực hiện trong khuôn khổ dự án.
 ## II.Cấu trúc thư mục
 * src/Info Chứa class phụ cho menu help
-* src/calculatormt chứa Lớp GUI
+* src/calculatormt/Gui chứa Lớp GUI 
 * src/calculatormt/Balan chứa lớp Bussiness logic
