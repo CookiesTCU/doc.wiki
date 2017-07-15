@@ -26,9 +26,6 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[Sản phẩm]]
 1. [[Kênh truyền thông]]
 1. [[Tin tức]]
-
-
-1. [[Cài đặt sử dụng CalculatorMT]]
 1. [[Lộ trình phát triển CalculatorMT]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
 1. [[Quy tắc viết mã nguồn CalculatorMT]]
