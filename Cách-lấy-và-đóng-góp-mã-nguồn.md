@@ -37,7 +37,6 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
 ## Cấu trúc tổ chức kho code 
 
   * Nhánh (branch) đi suốt chiều dài phát triển code là Master
-<img src=http://nvie.com/img/main-branches@2x.png width=220 align=right>
     * Nhánh chính là nhánh Master, nhánh này luôn đảm bảo rằng code được lưu trữ trên đó là phiên bản chính thức mới nhất đang được phát hành.
     * Nhánh Master là nhánh được cập nhật liên tục các đóng góp của tất cả mọi người ở mọi thời điểm. Nhánh này sẽ tiếp nhận các đóng góp của mọi người gửi đến thông qua việc tiếp nhận Pull Request cũng như tiếp nhận việc nhập các nhánh khác vào (integration branch). Khi nhánh Master đạt tới một mức độ chín mùi sẽ được dán nhãn phiên bản và quá trình phát hành phiên bản được tiến hành.
   * Ngoài  nhánh trên, kho code còn có các nhánh hỗ trợ phát triển cho các thành viên:
