@@ -14,6 +14,7 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[CalculatorMT-2.0-Release-Notes]]
 
 ## Nội dung
+1. [[Bắt đầu với CalculatorMT]]
 1. [[Mô tả dự án]]
 1. [[Thông tin về giấy phép]]
 1. [[Thông tin về tổ chức mã nguồn]]
@@ -27,22 +28,14 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[Kênh truyền thông]]
 1. [[Tin tức]]
 
-1. [[Bắt đầu với CalculatorMT]]
+
 1. [[Cài đặt sử dụng CalculatorMT]]
-1. [[Kiến trúc nghiệp vụ CalculatorMT]]
-1. [[Kiến trúc ứng dụng CalculatorMT]]
-1. [[Quy trình phát triển trong dự án CalculatorMT]]
 1. [[Lộ trình phát triển CalculatorMT]]
-1. [[Phân tích thiết kế phần mềm CalculatorMT]]
-1. [[Thiết kế giao diện UI UX]]
-1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
 1. [[Quy tắc viết mã nguồn CalculatorMT]]
 1. [[Gặp gỡ trao đổi (meetups)]]
-1. [[Đào tạo và chuyển giao công nghệ]]
-1. [[Thành viên cộng đồng]]
-1. [[Các kênh thông tin liên lạc và quy định]]
-1. [[Các thuật ngữ thường dùng]]
+
+
 
 ## Giấy phép sử dụng
 CalculatorMT sử dụng giấy phép mã nguồn mở MIT
