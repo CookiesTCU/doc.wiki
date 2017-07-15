@@ -9,6 +9,19 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 
 
 ## Thông tin phát hành
+1. [[Mô tả dự án]]
+1. [[Thông tin về giấy phép]]
+1. [[Thông tin về tổ chức mã nguồn]]
+1. [[Chuẩn lập trình]]
+1. [[Tài liệu cho người dùng cuối]]
+1. [[Tài liệu cho nhà phát triển]]
+1. [[Tài liệu thiết kế]]
+1. [[Danh sách lỗi]]
+1. [[Cách lấy và đóng góp mã nguồn]]
+1. [[Sản phẩm]]
+1. [[Kênh truyền thông]]
+1. [[Tin tức]]
+
 1. [[CalculatorMT-1.8-Release-Notes]]
 1. [[CalculatorMT-2.0-Release-Notes]]
 
