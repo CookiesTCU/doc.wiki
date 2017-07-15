@@ -9,6 +9,11 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 
 
 ## Thông tin phát hành
+
+1. [[CalculatorMT-1.8-Release-Notes]]
+1. [[CalculatorMT-2.0-Release-Notes]]
+
+## Nội dung
 1. [[Mô tả dự án]]
 1. [[Thông tin về giấy phép]]
 1. [[Thông tin về tổ chức mã nguồn]]
@@ -22,10 +27,6 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[Kênh truyền thông]]
 1. [[Tin tức]]
 
-1. [[CalculatorMT-1.8-Release-Notes]]
-1. [[CalculatorMT-2.0-Release-Notes]]
-
-## Nội dung
 1. [[Bắt đầu với CalculatorMT]]
 1. [[Cài đặt sử dụng CalculatorMT]]
 1. [[Kiến trúc nghiệp vụ CalculatorMT]]
