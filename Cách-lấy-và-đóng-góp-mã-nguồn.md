@@ -4,7 +4,7 @@
 
 ## Nguyên tắc phát triển code 
   * Tự do đóng góp: Tất cả mọi người dù là người quản lý kho code, thành viên đội code hay những người đóng góp thuộc các tổ chức, công ty, các cá nhân... đều có thể đóng góp phát triển code một cách tự do.
-  * Ghi công đóng góp: Việc phát triển code phải thực hiện trên kho code riêng, không được code trực tiếp trên kho code chính của OpenCPS (kể cả tài khoản của người quản lý kho code).
+  * Ghi công đóng góp: Việc phát triển code phải thực hiện trên kho code riêng, không được code trực tiếp trên kho code chính của CalculatorMT (kể cả tài khoản của người quản lý kho code).
   * Kiểm duyệt chéo: Những người quản lý kho code sẽ chịu trách nhiệm việc kiểm duyệt code được đóng góp vào kho code chính. (Nên hạn chế việc tự duyệt code của mình trên kho code chính).
 
 ## Quy trình tham gia phát triển code 
@@ -19,7 +19,7 @@ Nếu doanh nghiệp của bạn có nhiều nhân viên tham gia phát triển 
   * Đại diện doanh nghiệp fork dự án về kho code của doanh nghiệp.
   * Các thành viên trong doanh nghiệp fork dự án từ kho code của doanh nghiệp về kho code của cá nhân. Nhân viên doanh nghiệp Pull Request vào kho code của doanh nghiệp sau đó doanh nghiệp Pull Request vào kho code chung của CookiesTCU.
 
-Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp vào dự án của OpenCPS (phát triển ngoài giờ làm việc) và tham gia dưới tư cách là nhân viên của doanh nghiệp (phát triển trong giờ làm việc).
+Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp vào dự án của CalculatorMT (phát triển ngoài giờ làm việc) và tham gia dưới tư cách là nhân viên của doanh nghiệp (phát triển trong giờ làm việc).
 
 ### Các chú ý 
   *  Không nên chờ đến khi có kết quả cuối cùng mới commit lên kho code chính, vì như thế sẽ gia tăng nguy cơ xung đột code giữa các thành viên trong nhóm và giữa các nhóm với nhau.
@@ -27,13 +27,11 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
 
 ### Cấu hình `upstream` (để có thể đồng bộ các thay đổi với kho gốc chính của dự án)
   * Kiểm tra các kho `remote` hiện tại: `$ git remote -v`
-  * Thêm kho gốc chính thành `upstream`: `$ git remote add upstream git@github.com:VietOpenCPS/OpenCPS.git`
+  * Thêm kho gốc chính thành `upstream`: `$ git remote add upstream git@github.com:CookiesTCU/CalculatorMT.git`
   * Kiểm tra lại lần nữa (sẽ thấy kho `upstream` vừa được thêm vào)
 
 ### Đồng bộ code từ `upstream` (kho gốc chính của dự án)
-  * Lấy các thay đổi từ kho gốc về: `$ git fetch upstream` => các thay đổi trong nhánh `develop` sẽ được lấy về tại `upstream/develop`
-  * Chuyển sang nhánh `develop` trên kho `local`: `$ git checkout develop`
-  * Trộn các thay đổi trong `upstream/develop` vào `master`: `$ git merge upstream/develop`
+  * Lấy các thay đổi từ kho gốc về: `$ git fetch upstream`
   * Đẩy các thay đổi vừa trộn lên kho cá nhân trên GitHub: `$ git push`
 
 ## Cấu trúc tổ chức kho code 
