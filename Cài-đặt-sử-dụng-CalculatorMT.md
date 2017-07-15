@@ -1,4 +1,4 @@
-1.Cài đặt JDK 8.0
+``1.Cài đặt JDK 8.0
 
 2.Cài đặt Netbean 8.2
 
@@ -81,34 +81,50 @@ Bấm lệnh java Calculator để chãy chương trình
     - Với chế độ Program một số phím sẽ không thể sử dụng được (nếu dùng sẽ thông báo Math error!) tùy vào hệ cơ số bạn dùng là hệ nào (ví dụ trong hệ 10 thì không dùng được các số A, B, ...)
     
 3. CÁC TỔ HỢP PHÍM THAY THẾ
-    Phím	Khi ấn nút	Khi gõ tay
-
-    -----------------------------------------------------
-
-    √	        √	           sqrt
-
-    ⁿ√	        3ⁿ√81   	3sqrt81
-
-    ²	         ²	            ^2
-
-    π	         π                  pi
-
-    nCr  	ℂ             	nCr
-
-    nPr	         ℙ	        nPr
-
-    arsin	arcsin  	arcsin
-
-    STO	         sto    	sto
-
-    ≪	         ≪              <<
-
-    ≫	          ≫	         >>
-
-    And	          ∧	        And
-
-    Or        	∨	         Or
-
-    Xor	          ⊻     	Xor
-
-    Not  	¬       	Not
+<table>
+<tr>
+    <th>Phím</th><th>Khi ấn nút</th><th>Khi gõ tay</th>
+</tr>
+   <tr>
+    <td>√</td>	     <td>   √</td>	        <td>   sqrt</td>
+</tr>
+   <tr>
+  <td>  ⁿ√</td>	      <td> 3ⁿ√81 </td>  	<td>3sqrt81</td>
+</tr>
+   <tr>
+  <td>  ²</td>	        <td> ²	 </td>        <td>   ^2</td>
+</tr>
+   <tr>
+ <td>   π</td>	        <td> π    </td>            <td>  pi</td>
+</tr>
+   <tr>
+   <td> nCr </td> 	<td>ℂ   </td>          <td>	nCr</td>
+</tr>
+   <tr>
+  <td>  nPr</td>	        <td> ℙ	  </td>     <td> nPr</td>
+</tr>
+   <tr>
+  <td>  arsin</td>	<td>arcsin </td> 	<td>arcsin</td>
+</tr>
+   <tr>
+  <td>STO</td>	        <td> sto  </td>  	<td>sto</td>
+</tr>
+   <tr>
+  <td>  ≪</td>	        <td> ≪ </td>           <td>  <<</td>
+</tr>
+   <tr>
+  <td>  ≫</td>	          <td>≫</td>	        <td> >></td>
+</tr>
+   <tr>
+    <td>And</td>	         <td> ∧	</td>       <td> And</td>
+</tr>
+   <tr>
+   <td> Or </td>       	<td>∨	</td>       <td>  Or</td>
+</tr>
+   <tr>
+   <td> Xor</td>	         <td> ⊻ </td>    	<td>Xor</td>
+</tr>
+   <tr>
+    <td>Not  </td>	<td>¬  </td>     	<td>Not</td>
+</tr>
+   </table>
