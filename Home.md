@@ -34,7 +34,7 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 
 
 ## Giấy phép sử dụng
-CalculatorMT sử dụng giấy phép mã nguồn mở MIT
+CalculatorMT sử dụng giấy phép mã nguồn mở [MIT](https://github.com/CookiesTCU/CalculatorMT/blob/master/LICENSE)
 Ngay từ lúc xuất hiện ý tưởng, CalculatorMT được phát triển theo tinh thần tự do nguồn mở. Toàn bộ từ ý tưởng, tài liệu thiết kế cho đến mã nguồn được chia sẻ rộng rãi cho cộng đồng khai thác. 
 
 ## Tham khảo
