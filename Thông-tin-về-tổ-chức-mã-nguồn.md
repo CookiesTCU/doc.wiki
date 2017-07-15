@@ -1,5 +1,6 @@
+#Dự án được phát triển theo mô hình 3 lớp (3-tiers)
 ---------
-# 3-tiers
+### 3-tiers
 3-tiers là một kiến trúc kiểu client/server mà trong đó giao diện người dùng (UI-user interface), các quy tắc xử lý (BR-business rule hay BL-business logic), và việc lưu trữ dữ liệu được phát triển như những module độc lập, và hầu hết là được duy trì trên các nền tảng độc lập, và mô hình 3 tầng (3-tiers) được coi là một kiến trúc phần mềm và là một mẫu thiết kế.” (dịch lại từ wikipedia tiếng Anh).
 
 Đây là kiến trúc triển khai ứng dụng ở mức vật lý .Kiến trúc gồm 3 module chính và riêng biệt :
@@ -29,12 +30,12 @@ Mô hình 3-layer gồm có 3 phần chính :
 * Dễ bàn giao. Nếu mọi người đều theo một quy chuẩn đã được định sẵn, thì công việc bàn giao, tương tác với nhau sẽ dễ dàng hơn và tiết kiệm được nhiều thời gian.
 * Dễ phân phối khối lượng công việc. Mỗi một nhóm, một bộ phận sẽ nhận một nhiệm vụ trong mô hình 3 lớp. Việc phân chia rõ ràng như thế sẽ giúp các lập trình viên kiểm soát được khối lượng công việc của mình.
 Phân tích chi tiết từng layer trong mô hình 3 lớp .
-## 1. Presentation Layer (GUI):
+#### 1. Presentation Layer (GUI):
 ![GUI](https://static.techtalk.vn/wp-content/uploads/2017/03/Screen-Shot-2017-03-18-at-8.44.06-AM.png)
 Có hai thành phần chính sau đây với những tác vụ cụ thể:
 UI Components : gồm các thành phần tạo nên giao diện của ứng dụng (GUI). Chúng chịu trách nhiệm thu nhận và hiển thị dữ liệu cho người dùng… Ví dụ : textbox, button, combobox, …
 UI Process Components : là thành phần chịu trách nhiệm quản lý các quá trình chuyển đổi giữa các UI… Ví dụ : Sắp xếp quá trình kiểm tra thông tin khách hàng:
-## 2. Bussiness Layer (BLL) :
+#### 2. Bussiness Layer (BLL) :
 ![Bussiness](https://static.techtalk.vn/wp-content/uploads/2017/03/Screen-Shot-2017-03-18-at-8.44.32-AM.png)
 Lớp này gồm 4 thành phần:
 
@@ -45,4 +46,8 @@ Ví dụ : Thực hiện mua một đơn hàng trên tiki qua nhiều bước : 
 Ví dụ : Tiếp tục ví dụ ở trên. Bạn sẽ cần một Bussiness Component để kiểm tra gói hàng có khả dụng không ? hay một component để tính tổng chi phí,…
 * Bussiness Entities : thường được sử dụng như Data Transfer Objects ( DTO ) . Bạn có thể sử dụng để truyền dữ liệu giữa các lớp (Presentation và Data Layer). Chúng thường là cấu trúc dữ liệu ( DataSets, XML,… ) hay các lớp đối tượng đã được tùy chỉnh.
 Ví dụ : tạo 1 class Student lưu trữ các dữ liệu về tên, ngày sinh, ID, lớp.
-## 3. Data Layer (DAL) : Phần này không được thực hiện trong khuôn khổ dự án.
+#### 3. Data Layer (DAL) : Phần này không được thực hiện trong khuôn khổ dự án.
+## Cấu trúc thư mục
+* src/Info Chứa class phụ cho menu help
+* src/calculatormt chứa Lớp GUI
+* src/calculatormt/Balan chứa lớp Bussiness logic
