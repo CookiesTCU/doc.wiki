@@ -22,7 +22,7 @@ Phần Basic hiển thị chức năng tính toán cơ bản gồm cộng trừ 
 
 **2.Advanced**
 
-Phần này,ngoài chức năng tính toán cơ bản,còn có tính các góc trong hình học:sin,cos,tan,tính pi,đổi góc ra radian
+Phần này,ngoài chức năng tính toán cơ bản,còn có tính lượng giác:sin,cos,tan,tính pi,đổi góc ra radian
 
 ![](https://image.ibb.co/mFs4ck/Capture2.png)
 
