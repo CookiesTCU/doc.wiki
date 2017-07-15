@@ -14,7 +14,7 @@ Những gì chúng tôi đã làm được:
 * Phát triển theo mô hình 3 lớp (3-tiers) giúp việc quản lý code,chỉnh sửa sau này dẽ dàng hơn.
 
 2.Nhược điểm:
-* Giao diện chưa hoàn chỉnh,còn thiếu sót rất nhiều những tính năng để hoàn thiện chương trình
+* Giao diện còn đơn giản,còn thiếu sót rất nhiều những tính năng để hoàn thiện chương trình. 
 
 ## Làm thế nào để được hỗ trợ khi găp khó khăn
 Khi bạn gặp khó khăn trong việc phát triển phần mềm,hãy liên lạc với chúng tôi qua địa chỉ email:tranhieukk@gmail.com
