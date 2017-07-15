@@ -1,6 +1,6 @@
-#Dự án được phát triển theo mô hình 3 lớp (3-tiers)
+# Dự án được phát triển theo mô hình 3 lớp (3-tiers)
 ---------
-### 3-tiers
+### I.Mô hình 3-tiers
 3-tiers là một kiến trúc kiểu client/server mà trong đó giao diện người dùng (UI-user interface), các quy tắc xử lý (BR-business rule hay BL-business logic), và việc lưu trữ dữ liệu được phát triển như những module độc lập, và hầu hết là được duy trì trên các nền tảng độc lập, và mô hình 3 tầng (3-tiers) được coi là một kiến trúc phần mềm và là một mẫu thiết kế.” (dịch lại từ wikipedia tiếng Anh).
 
 Đây là kiến trúc triển khai ứng dụng ở mức vật lý .Kiến trúc gồm 3 module chính và riêng biệt :
@@ -47,7 +47,7 @@ Ví dụ : Tiếp tục ví dụ ở trên. Bạn sẽ cần một Bussiness Com
 * Bussiness Entities : thường được sử dụng như Data Transfer Objects ( DTO ) . Bạn có thể sử dụng để truyền dữ liệu giữa các lớp (Presentation và Data Layer). Chúng thường là cấu trúc dữ liệu ( DataSets, XML,… ) hay các lớp đối tượng đã được tùy chỉnh.
 Ví dụ : tạo 1 class Student lưu trữ các dữ liệu về tên, ngày sinh, ID, lớp.
 #### 3. Data Layer (DAL) : Phần này không được thực hiện trong khuôn khổ dự án.
-## Cấu trúc thư mục
+## II.Cấu trúc thư mục
 * src/Info Chứa class phụ cho menu help
 * src/calculatormt chứa Lớp GUI
 * src/calculatormt/Balan chứa lớp Bussiness logic
