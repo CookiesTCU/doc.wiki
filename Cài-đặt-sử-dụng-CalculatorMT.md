@@ -82,18 +82,33 @@ Bấm lệnh java Calculator để chãy chương trình
     
 3. CÁC TỔ HỢP PHÍM THAY THẾ
     Phím	Khi ấn nút	Khi gõ tay
+
     -----------------------------------------------------
+
     √	        √	           sqrt
+
     ⁿ√	        3ⁿ√81   	3sqrt81
+
     ²	         ²	            ^2
+
     π	         π                  pi
+
     nCr  	ℂ             	nCr
+
     nPr	         ℙ	        nPr
+
     arsin	arcsin  	arcsin
+
     STO	         sto    	sto
+
     ≪	         ≪              <<
+
     ≫	          ≫	         >>
+
     And	          ∧	        And
+
     Or        	∨	         Or
+
     Xor	          ⊻     	Xor
+
     Not  	¬       	Not
