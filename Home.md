@@ -5,7 +5,7 @@ Trước khi bắt đầu, mời bạn tham khảo Bộ qui tắc ứng xử: [[
 Calculator cung cấp một mô hình toàn diện cho người dùng và người lập trình dựa trên Java hiện đại-trên bất kì loại nền tảng triển khai nào.Một yếu tố quan trọng của Calculator là cung cấp nhiều chức năng thuận tiện cho việc tính toán cơ bản và cho người lập trình khi biểu diễn số nhị phân. Đây là sản phẩm nguồn mở được phát triển nhằm mục tiêu học tập môn Phát triển mã nguồn mở.
 
 ## Trang web
-* Trang truyên thông: [Fanpage](https://www.facebook.com/Calculatormt-484613765210615/)
+* Trang truyền thông: [Fanpage](https://www.facebook.com/Calculatormt-484613765210615/)
 
 
 ## Thông tin phát hành
