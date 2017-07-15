@@ -168,4 +168,4 @@ Trong đó:
 Đối với biến public chỉ input dữ liệu vào  dùng “pi”
 Đối với biến public chỉ output dữ liệu vào  dùng “po”
 + Biến private/protected: dùng “m”
-
+Tham khảo thêm [Quy tắc viết mã  nguồn](https://github.com/CookiesTCU/doc/wiki/Quy-t%E1%BA%AFc-vi%E1%BA%BFt-m%C3%A3-ngu%E1%BB%93n-CalculatorMT)
