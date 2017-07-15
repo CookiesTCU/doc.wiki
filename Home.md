@@ -23,7 +23,6 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[Tài liệu thiết kế]]
 1. [[Danh sách lỗi]]
 1. [[Cách lấy và đóng góp mã nguồn]]
-1. [[Sản phẩm]]
 1. [[Kênh truyền thông]]
 1. [[Tin tức]]
 1. [[Lộ trình phát triển CalculatorMT]]
