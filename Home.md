@@ -14,7 +14,6 @@ Calculator cung cấp một mô hình toàn diện cho người dùng và ngư�
 1. [[CalculatorMT-2.0-Release-Notes]]
 
 ## Nội dung
-1. [[Bắt đầu với CalculatorMT]]
 1. [[Mô tả dự án]]
 1. [[Thông tin về giấy phép]]
 1. [[Thông tin về tổ chức mã nguồn]]
