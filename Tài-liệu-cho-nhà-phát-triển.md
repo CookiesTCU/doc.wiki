@@ -38,11 +38,11 @@ https://backlogtool.com/git-guide/vn/
 http://laptrinh.vn/d/4225-cac-lenh-git-co-ban.html
 
 ## Câu hỏi thường gặp (FAQ)
-1. Làm thế nào để tôi có thể phát triển cho phần mềm này?
+**1. Làm thế nào để tôi có thể phát triển cho phần mềm này?**
 
 Bạn hãy đọc trong [Tài liệu dành cho người dùng cuối](https://github.com/CookiesTCU/doc/wiki/T%C3%A0i-li%E1%BB%87u-cho-ng%C6%B0%E1%BB%9Di-d%C3%B9ng-cu%E1%BB%91i), bạn sẽ hiểu khái quát hơn về project và bạn sẽ phải Clone về máy tính của bạn,sau đó bạn có thể bắt đầu phát triển thêm cho dự án của mình
 
-2.Ngoài cách download zip về máy khi tôi clone, còn cách nào có thể được sử dụng ?
+**2.Ngoài cách download zip về máy khi tôi clone, còn cách nào có thể được sử dụng ?**
 
 Đối với hệ điều hành Windows
 
