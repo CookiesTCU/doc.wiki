@@ -37,11 +37,14 @@ Tài liệu này gồm 6 phần với các nội dung chính như sau:<br/>
 Chức  năng của phần mềm được chia thành các mode. Sử dụng các phương thức khỏi tạo giao diện ở tầng giao diện và các phương thức xử lý logic ở tầng business. 
 ### 3.2. Mô tả kiến trúc
 [Mô tả sự phân rã của từng thành phần. Có thể sử dụng phương pháp hướng cấu trúc hoặc phương pháp hướng đối tượng để mô tả. Nếu sử dụng phương pháp hướng cấu trúc, cần đưa ra lược đồ DFD mức đỉnh và các lược đồ phân rã cấu trúc trong các thành phần (phân hệ). Nếu sử dụng phương  pháp hướng đối tượng, cần đưa ra mô hình phân hệ, các lược đồ đối tượng, các lược đồ phân cấp (thừa kế - generalization), các lược đồ liên hợp (aggregation), và nếu có thể đưa ra đặc tả giao diện và các lược đồ tuần tự trong các thành phần (phân hệ)]
-## 4. THIẾT KẾ DỮ LIỆU
-### 4.1. Mô tả dữ liệu
+## 4. THIẾT KẾ DỮ LIỆU  <br/>
+### 4.1. Mô tả dữ liệu  <br/>
 [Giải thích các thông tin liên quan đến phần mềm được chuyển thành các cấu trúc dữ liệu nào]
 ### 4.2. Từ điển dữ liệu
-[Đưa ra theo thứ tự alphabet các thực thể dữ liệu hoặc các dữ liệu chính của phần mềm cùng với kiểu và sự mô tả của chúng. Nếu trong 3.2 sử dụng phương pháp hướng cấu trúc, cần đưa ra ở đây danh sách các hàm và tham số của các hàm đó. Nếu trong ### 3.2 sử dụng phương pháp hướng đối tượng, cần đưa ra danh sách các đối tượng (lớp), thuộc tính, phương thức của các đối tượng (lớp) cùng với các tham số]
+[Đưa ra theo thứ tự alphabet các thực thể dữ liệu hoặc các dữ liệu chính của phần mềm cùng với kiểu và sự mô tả của chúng. Nếu trong 3.2 sử dụng phương pháp hướng cấu trúc, cần đưa ra ở đây danh sách các hàm và tham số của các hàm đó. Nếu trong 3.2 sử dụng phương pháp hướng đối tượng, cần đưa ra danh sách các đối tượng (lớp), thuộc tính, phương thức của các đối tượng (lớp) cùng với các tham số]
+
+![diagram1](https://github.com/tranhieukk/HocOpenSource/blob/master/Untitled%20Diagram1.jpg?raw=true)
+![diagrammm](https://raw.githubusercontent.com/tranhieukk/HocOpenSource/master/Untitled%20Diagram.jpg)
 ## 5. THIẾT KẾ CÁC THÀNH PHẦN (PHÂN HỆ)
 ### 5.1. Thành phần 1
 [Nếu trong phần 3.2 sử dụng phương pháp hướng cấu trúc thì trong các thành phần (phân hệ) cần mô tả các chức năng bằng ngôn ngữ PDL (procedure description language) hoặc giả mã. Nếu sử dụng phương pháp hướng đối tượng trong 3.2 thì trong các thành phần (phân hệ) cần mô tả các phương thức của các đối tượng đã nhận được trong 3.2 bằng PDL hoặc giả mã.]
@@ -52,7 +55,12 @@ Chức  năng của phần mềm được chia thành các mode. Sử dụng cá
 ### 6.1. Mô tả tổng quan
 [Mô tả các chức năng của phần mềm  từ quan điểm của người sử dụng. Giải thích làm thế nào người sử dụng sẽ có thể sử dụng phần mềm đang thiết kế để thực hiện tất cả các chức năng đã xác định và những thông tin phần mềm phản hồi cho người sử dụng khi thực hiện các chức năng đó.]
 ### 6.2. Hình ảnh giao diện
+
 [Đưa ra hình ảnh màn hình hiển thị giao diện từ quan điểm của người sử dụng.Đây có thể là hình ảnh vẽ tay hoặc được vẽ bằng công cụ nào đó. Chỉ cần đưa ra hình ảnh càng chính xác càng tốt.]
+![](https://image.ibb.co/da1aiQ/Capture.png)
+![](https://image.ibb.co/mFs4ck/Capture2.png)
+![](https://image.ibb.co/f4RfHk/Capture3.png)
+
 ### 6.3. Các đối tượng giao diện và hoạt động đi kèm
 [Mô tả các đối tượng (button, menu,…) trên giao diện và hoạt động đi kèm với các đối tượng đó]
 ## 7. PHỤ LỤC
