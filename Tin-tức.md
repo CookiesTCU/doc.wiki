@@ -1,1 +1,3 @@
-Tin tức được cập nhật thường xuyên trên [fanpage](https://www.facebook.com/Calculatormt-484613765210615/?fref=ts)
+Tin tức được cập nhật thường xuyên:
+* Trên [fanpage](https://www.facebook.com/Calculatormt-484613765210615/?fref=ts)
+* Trên website: calculator.96.lt
