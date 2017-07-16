@@ -78,7 +78,7 @@ Lệnh P2; <br/>
 ………………………
 else <br/>
 Lệnh Q; <br/>
-2. for / foreach <br/>
+### 2. for / foreach <br/>
 for (int i=0; i<n; i++) <br/>
 { <br/>
 Lệnh P1; <br/>
@@ -91,7 +91,7 @@ Lệnh P1; <br/>
 Lệnh P2; <br/>
 ………….. <br/>
 } <br/>
-3. while / do-while <br/>
+### 3. while / do-while <br/>
 while (điều kiện) <br/>
 Lệnh P; <br/>
 do <br/>
@@ -100,7 +100,7 @@ Lệnh P1; <br/>
 Lệnh P2; <br/>
 …………… <br/>
 }while (điều kiện) <br/>
-4. switch case <br/>
+### 4. switch case <br/>
 switch (điều kiện) <br/>
 { <br/>
 case <giá trị 1>: <br/>
@@ -136,27 +136,27 @@ finally <br/>
 { <br/>
 ……….. <br/>
 } <br/>
-6. Dòng trống (Blank Lines) <br/>
+### 6. Dòng trống (Blank Lines) <br/>
 - Giữa các phương thức trong 1 lớp phải có 1 dòng trống tách biệt. <br/>
 - Giữa các phương thức và các thuộc tính phải có 1 dòng trống. <br/>
 - Giữa các biến cục bộ và câu lệnh đầu tiên trong phương thức nên có 1 dòng trống (để dễ đọc) <br/>
 - Giữa các phần (section) bên trong 1 phương thức nên có 1 dòng trống (để dễ đọc) <br/>
 ## VIII. QUI ƯỚC ĐẶT TÊN <br/>
-1. Tên lớp <br/>
+### 1. Tên lớp <br/>
 - Tên lớp phải là danh từ hoặc cụm danh từ <br/>
 - Sử dụng cách viết hoa của Pascal <br/>
-2. Tên Interface <br/>
+### 2. Tên Interface <br/>
 - Tên interface phải là danh từ, cụm danh từ hoặc tính từ <br/>
 - Sử dụng cách viết hoa của Pascal <br/>
 - Bắt đầu bằng tiếp đầu ngữ “I” <br/>
-3. Tên phương thức (hàm) <br/>
+### 3. Tên phương thức (hàm) <br/>
 - Tên phương thức sử dụng động từ hay cụm động từ. <br/>
 - Sử dụng cách viết hoa của Pascal <br/>
 - Tiếp đầu ngữ: <br/>
 o Phương thức cục bộ: “mfnc” <br/>
 o Phương thức toàn cục: ”pfnc” <br/>
 o Phương thức tĩnh: ”sfnc” <br/>
-4. Tên biến <br/>
+### 4. Tên biến <br/>
 - Các biến chạy dùng trong vòng lặp: i, j, k, l, m, n <br/>
 - Các biến khác được đặt tên theo nguyên tắc sau: <br/>
 [<Phạm vi>_]<tiếp đầu ngữ><tên biến> <br/>
