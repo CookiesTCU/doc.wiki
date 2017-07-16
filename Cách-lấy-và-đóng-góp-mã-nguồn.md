@@ -41,7 +41,7 @@ Theo hình thức này, một cá nhân vừa có thể tham gia trực tiếp v
     * Nhánh Master được cập nhật liên tục các đóng góp của tất cả mọi người ở mọi thời điểm. Nhánh này sẽ tiếp nhận các đóng góp của mọi người gửi đến thông qua việc tiếp nhận Pull Request cũng như tiếp nhận việc nhập các nhánh khác vào (integration branch). Khi nhánh Master đạt tới một mức độ chín mùi sẽ được dán nhãn phiên bản và quá trình phát hành phiên bản được tiến hành.
   * Ngoài  nhánh trên, kho code còn có các nhánh hỗ trợ phát triển cho các thành viên:
     * TrungHieu branches 
-    * HiDang branches 
+    * HaiDang branches 
     * HoangUyen branches 
   * Để đánh dấu các mốc quan trọng (ví dụ các phiên bản được phát hành), ta sử dụng các tag. Các tag này sẽ giúp truy cập nhanh đến kho code tại thời điểm diễn ra dấu mốc sự kiện được đánh dấu.
 
