@@ -13,21 +13,22 @@ Tài liệu này là cơ sở giao tiếp của các thành viên phát triển,
 <td></td><td></td><td></td>
 </tr>
 </table>
-### 1.4. Tài liệu tham khảo
+
+### 1.4. Tài liệu tham khảo<br/>
+
 * IEEE 1016-1998]
-## 1.5. Mô tả tài liệu
-Tài liệu này gồm 6 phần với các nội dung chính như sau:
-* Phần 1: Giới thiệu đưa ra mục đích và phạm vi của tài liệu
-* Phần 2:Tổng quan về phần mềm. Mô tả khái quát về yêu cầu của  phần mềm đang thiết kế
-* Phần 3:Thiết kế kiến trúc phần mềm. Mô tả các thành phần và sự phân rã của nó
-* Phần 4: Thiết kế dữ liệu. Đưa ra danh sách chi tiết các thuộc tính, phương thức và các kiểu dữ liệu của chúng.
-* Phần 5: Thiết kế thành phần. Mô tả các phương thức của các đối tượng đã nhận được trong phần 3 giả mã
-* Phần 6:Thiết kế giao diện người sử dụng. Mô tả các chức năng của phần mềm từ quan điểm của người sử dụng. Giải thích làm * thế nào người sử dụng sẽ có thể sử dụng phần mềm đang thiết kế để thực hiện tất cả các chức năng đã xác định và những 
-* thông tin phần mềm phản hồi cho người sử dụng khi thực hiện các chức năng đó.
-* Phần 7: Phụ lục: 
+## 1.5. Mô tả tài liệu<br/>
+Tài liệu này gồm 6 phần với các nội dung chính như sau:<br/>
+* Phần 1: Giới thiệu đưa ra mục đích và phạm vi của tài liệu<br/>
+* Phần 2:Tổng quan về phần mềm. Mô tả khái quát về yêu cầu của  phần mềm đang thiết kế<br/>
+* Phần 3:Thiết kế kiến trúc phần mềm. Mô tả các thành phần và sự phân rã của nó<br/>
+* Phần 4: Thiết kế dữ liệu. Đưa ra danh sách chi tiết các thuộc tính, phương thức và các kiểu dữ liệu của chúng.<br/>
+* Phần 5: Thiết kế thành phần. Mô tả các phương thức của các đối tượng đã nhận được trong phần 3 giả mã<br/>
+* Phần 6:Thiết kế giao diện người sử dụng. Mô tả các chức năng của phần mềm từ quan điểm của người sử dụng. Giải thích làm thế nào người sử dụng sẽ có thể sử dụng phần mềm đang thiết kế để thực hiện tất cả các chức năng đã xác định và những  thông tin phần mềm phản hồi cho người sử dụng khi thực hiện các chức năng đó.<br/>
+* Phần 7: Phụ lục: <br/>
 		
-## 2. TỔNG QUAN VỀ PHẦN MỀM
- Phần mềm máy tính (Calculator) bằng ngôn ngữ Java 
+## 2. TỔNG QUAN VỀ PHẦN MỀM <br/>
+ Phần mềm máy tính (Calculator) bằng ngôn ngữ Java <br/>
 * Phần mềm CalculatorMT là phần mềm máy tính đơn giản với các chức năng tính toán cơ bản nhất. Được xây dựng với ý tưởng hoàn toàn mới để tạo ra sự khác biệt về tính năng đối với các sản phẩm cùng loại.Bằng cách sử dụng hệ kí pháp Balan.
 * CalculatorMT được phát triển theo mô hình 2 lớp. Presentation Layer và Business Logic Layer
 * Calculator cung cấp một mô hình toàn diện cho người dùng và người lập trình dựa trên Java hiện đại-trên bất kì loại nền tảng triển khai nào.Một yếu tố quan trọng của Calculator là cung cấp nhiều chức năng thuận tiện cho việc tính toán cơ bản và cho người lập trình khi biểu diễn số nhị phân.
