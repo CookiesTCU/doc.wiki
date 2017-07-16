@@ -61,111 +61,109 @@ o Phương thức khởi tạo + huỷ
 o Các hàm xử lý sự kiện
 o Các hàm tự tạo
 (Có thể dùng #region để nhóm các biến, phương thức cùng loại lại với nhau)
-## VII. CÂU LỆNH
-- Mỗi câu lệnh nên đặt trên 1 dòng riêng.
-- Câu lệnh return cuối cùng trong hàm nên có dòng trống phía trước.
-1. Câu lệnh if, if-else, if else – ifelse
-if (điều kiện)
-Lệnh P;
-if (điều kiện)
-Lệnh P;
-else
-Lệnh Q;
-if (điều kiện 1)
-Lệnh P1;
-else if (điều kiện 2)
-Lệnh P2;
+## VII. CÂU LỆNH <br/>
+- Mỗi câu lệnh nên đặt trên 1 dòng riêng. <br/>
+- Câu lệnh return cuối cùng trong hàm nên có dòng trống phía trước. <br/>
+### 1. Câu lệnh if, if-else, if else – ifelse <br/>
+if (điều kiện) <br/>
+Lệnh P; <br/>
+if (điều kiện) <br/>
+Lệnh P; <br/>
+else <br/>
+Lệnh Q; <br/>
+if (điều kiện 1) <br/>
+Lệnh P1; <br/>
+else if (điều kiện 2) <br/>
+Lệnh P2; <br/>
 ………………………
-else
-Lệnh Q;
-2. for / foreach
-for (int i=0; i<n; i++)
-{
-Lệnh P1;
-Lệnh P2;
-…………..
-}
-foreach (int i in IntList)
-{
-Lệnh P1;
-Lệnh P2;
-…………..
-}
-3. while / do-while
-while (điều kiện)
-Lệnh P;
-do
-{
-Lệnh P1;
-Lệnh P2;
-……………
-}while (điều kiện)
-4. switch case
-switch (điều kiện)
-{
-case <giá trị 1>:
-Lệnh P1;
-…………..
-break;
-case <giá trị 2>:
-Lệnh P1;
-…………..
-break;
-……………………
-default:
-Lệnh Q1;
-………
-}
-5. try-catch
-try
-{
-…………
-}catch()
-{
-………...
-}
-Hoặc
-try
-{
-………….
-}catch(…..)
-{
-…………
-}
-finally
-{
-………..
-}
-6. Dòng trống (Blank Lines)
-- Giữa các phương thức trong 1 lớp phải có 1 dòng trống tách biệt.
-- Giữa các phương thức và các thuộc tính phải có 1 dòng trống.
-- Giữa các biến cục bộ và câu lệnh đầu tiên trong phương thức nên có 1 dòng
-trống (để dễ đọc)
-- Giữa các phần (section) bên trong 1 phương thức nên có 1 dòng trống (để dễ
-đọc)
-## VIII. QUI ƯỚC ĐẶT TÊN
-1. Tên lớp
-- Tên lớp phải là danh từ hoặc cụm danh từ
-- Sử dụng cách viết hoa của Pascal
-2. Tên Interface
-- Tên interface phải là danh từ, cụm danh từ hoặc tính từ
-- Sử dụng cách viết hoa của Pascal
-- Bắt đầu bằng tiếp đầu ngữ “I”
-3. Tên phương thức (hàm)
-- Tên phương thức sử dụng động từ hay cụm động từ.
-- Sử dụng cách viết hoa của Pascal
-- Tiếp đầu ngữ:
-o Phương thức cục bộ: “mfnc”
-o Phương thức toàn cục: ”pfnc”
-o Phương thức tĩnh: ”sfnc”
-4. Tên biến
-- Các biến chạy dùng trong vòng lặp: i, j, k, l, m, n
-- Các biến khác được đặt tên theo nguyên tắc sau:
-[<Phạm vi>_]<tiếp đầu ngữ><tên biến>
-Trong đó:
-• Phạm vi:
-+ Biến public trong lớp/interface: dùng “p”.
-Đối với biến public chỉ input dữ liệu vào  dùng “pi”
-Đối với biến public chỉ output dữ liệu vào  dùng “po”
-+ Biến private/protected: dùng “m”
+else <br/>
+Lệnh Q; <br/>
+2. for / foreach <br/>
+for (int i=0; i<n; i++) <br/>
+{ <br/>
+Lệnh P1; <br/>
+Lệnh P2; <br/>
+………….. <br/>
+} <br/>
+foreach (int i in IntList) <br/>
+{ <br/>
+Lệnh P1; <br/>
+Lệnh P2; <br/>
+………….. <br/>
+} <br/>
+3. while / do-while <br/>
+while (điều kiện) <br/>
+Lệnh P; <br/>
+do <br/>
+{ <br/>
+Lệnh P1; <br/>
+Lệnh P2; <br/>
+…………… <br/>
+}while (điều kiện) <br/>
+4. switch case <br/>
+switch (điều kiện) <br/>
+{ <br/>
+case <giá trị 1>: <br/>
+Lệnh P1; <br/>
+………….. <br/>
+break; <br/>
+case <giá trị 2>: <br/>
+Lệnh P1; <br/>
+………….. <br/>
+break; <br/>
+…………………… <br/>
+default: <br/>
+Lệnh Q1; <br/>
+……… <br/>
+} <br/> 
+5. try-catch <br/>
+try <br/>
+{ <br/>
+………… <br/>
+}catch() <br/>
+{ <br/>
+………... <br/>
+} <br/>
+Hoặc <br/>
+try <br/>
+{ <br/>
+…………. <br/>
+}catch(…..) <br/>
+{ <br/>
+………… <br/>
+} <br/>
+finally <br/>
+{ <br/>
+……….. <br/>
+} <br/>
+6. Dòng trống (Blank Lines) <br/>
+- Giữa các phương thức trong 1 lớp phải có 1 dòng trống tách biệt. <br/>
+- Giữa các phương thức và các thuộc tính phải có 1 dòng trống. <br/>
+- Giữa các biến cục bộ và câu lệnh đầu tiên trong phương thức nên có 1 dòng trống (để dễ đọc) <br/>
+- Giữa các phần (section) bên trong 1 phương thức nên có 1 dòng trống (để dễ đọc) <br/>
+## VIII. QUI ƯỚC ĐẶT TÊN <br/>
+1. Tên lớp <br/>
+- Tên lớp phải là danh từ hoặc cụm danh từ <br/>
+- Sử dụng cách viết hoa của Pascal <br/>
+2. Tên Interface <br/>
+- Tên interface phải là danh từ, cụm danh từ hoặc tính từ <br/>
+- Sử dụng cách viết hoa của Pascal <br/>
+- Bắt đầu bằng tiếp đầu ngữ “I” <br/>
+3. Tên phương thức (hàm) <br/>
+- Tên phương thức sử dụng động từ hay cụm động từ. <br/>
+- Sử dụng cách viết hoa của Pascal <br/>
+- Tiếp đầu ngữ: <br/>
+o Phương thức cục bộ: “mfnc” <br/>
+o Phương thức toàn cục: ”pfnc” <br/>
+o Phương thức tĩnh: ”sfnc” <br/>
+4. Tên biến <br/>
+- Các biến chạy dùng trong vòng lặp: i, j, k, l, m, n <br/>
+- Các biến khác được đặt tên theo nguyên tắc sau: <br/>
+[<Phạm vi>_]<tiếp đầu ngữ><tên biến> <br/>
+Trong đó: <br/>
+• Phạm vi: <br/>
++ Biến public trong lớp/interface: dùng “p”. <br/>
+Đối với biến public chỉ input dữ liệu vào  dùng “pi” <br/>
+Đối với biến public chỉ output dữ liệu vào  dùng “po” <br/>
++ Biến private/protected: dùng “m” <br/>
 Tham khảo thêm [Quy tắc viết mã  nguồn](https://github.com/CookiesTCU/doc/wiki/Quy-t%E1%BA%AFc-vi%E1%BA%BFt-m%C3%A3-ngu%E1%BB%93n-CalculatorMT)
