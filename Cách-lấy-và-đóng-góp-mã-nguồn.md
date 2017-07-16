@@ -55,5 +55,5 @@ Việc phát hành Calculator được thực hiện bằng cách tagging trực
 * Push lại lên kho gốc trên GitHub: `git push`
 
 * Lưu ý:
- * Release Notes cần được viết riêng trước lên một trang wiki mới và link vào trang wiki Home tại phần [Thông tin phát hành](https://github.com/CookiesTCU/doc/wiki#th%C3%B4ng-tin-ph%C3%A1t-h%C3%A0nh)
- #Tham khảo thêm tại [Quy trình làm việc trên kho Github](https://github.com/CookiesTCU/doc/wiki/Quy-t%E1%BA%AFc-l%C3%A0m-vi%E1%BB%87c-tr%C3%AAn-kho-m%C3%A3-ngu%E1%BB%93n-Github)
+ * Release Notes cần được viết riêng trước lên một trang wiki mới và link vào trang wiki Home tại phần [Thông tin phát hành](https://github.com/CookiesTCU/doc/wiki#th%C3%B4ng-tin-ph%C3%A1t-h%C3%A0nh)<br/>
+ # Tham khảo thêm tại [Quy trình làm việc trên kho Github](https://github.com/CookiesTCU/doc/wiki/Quy-t%E1%BA%AFc-l%C3%A0m-vi%E1%BB%87c-tr%C3%AAn-kho-m%C3%A3-ngu%E1%BB%93n-Github)
