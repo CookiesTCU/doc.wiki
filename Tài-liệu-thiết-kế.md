@@ -9,7 +9,9 @@ Tài liệu này là cơ sở giao tiếp của các thành viên phát triển,
 <tr>
 <th>Thuật ngữ</th>	<th>Định nghĩa</th>	<th>Giải thích</th>
 </tr>
-<tr><td></td><td></td><<td></td>/tr>
+<tr>
+<td></td><td></td><td></td>
+</tr>
 </table>
 ### 1.4. Tài liệu tham khảo
 * IEEE 1016-1998]
