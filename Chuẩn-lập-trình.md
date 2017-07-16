@@ -2,8 +2,6 @@
 ## I. TỔ CHỨC TẬP TIN, THƯ MỤC
 - Đặt tên tập tin ngắn gọn (độ dài tên tập tin nên <=8 ký tự)
 - Lưu mỗi lớp trong một tập tin riêng biệt và tên tập tin phải trùng với tên lớp.
-
-của Namespace
 ## II. NGẮT DÒNG, THỤT VÀO ĐẦU DÒNG
 - Khi một biểu thức quá dài, ta phải ngắt dòng biểu thức đó theo nguyên tắc sau:
 o Ngắt sau dấu phẩy
