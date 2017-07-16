@@ -1,0 +1,1 @@
+Xem danh sách lỗi tại [Issue](https://github.com/CookiesTCU/CalculatorMT/issues)
