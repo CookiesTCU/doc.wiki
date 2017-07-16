@@ -1,10 +1,5 @@
-``1.Cài đặt JDK 8.0
-
-2.Cài đặt Netbean 8.2
-
-3.Tải bộ mã nguồn trên git tại [đây](https://github.com/CookiesTCU/CalculatorMT/releases) 
-
-4.Tiến hành biên dịch và chạy
+## 1.Cài đặt JDK 8.0
+## 2.Tải trương trình tại [đây](http://calculatormt.96.lt/Downloads.html) 
 ## Phần mềm máy tính (Calculator) bằng ngôn ngữ Java 
 Calculator cung cấp một mô hình toàn diện cho người dùng và người lập trình dựa trên Java hiện đại-trên bất kì loại nền tảng triển khai nào.Một yếu tố quan trọng của Calculator là cung cấp nhiều chức năng thuận tiện cho việc tính toán cơ bản và cho người lập trình khi biểu diễn số nhị phân.
 
@@ -32,41 +27,7 @@ Phần này trình bày các chức năng bổ sung của các phép toán thao 
 
 ![](https://image.ibb.co/f4RfHk/Capture3.png)
 
-### Điều kiện tiên quyết
-Bạn phải cài đặt Netbeans with JDK 8 trước khi sử dụng chương trình
 
-Đường link:[http://http://www.oracle.com/technetwork/articles/javase/jdk-netbeans-jsp-142931.html](http://http://www.oracle.com/technetwork/articles/javase/jdk-netbeans-jsp-142931.html)
-
-###Hướng dẫn sử dụng
-Bạn nhấn vào ô màu xanh Clone or download chọn Download Zip đề tải về máy
-
-![](https://image.ibb.co/nuc4ck/Capture4.png)
-
-Sau khi tải về,giải nén ra,sử dụng Netbeans để mở ra
-
-Chọn File,sau đó chọn Open Projects
- 
-![](https://image.ibb.co/kmUynk/Capture5.png)
-
-Mở đến thư mục bạn vừa giải nén, chọn Calculator sau đó mở ra,chọn nút biểu tượng tam giác màu xanh để chạy chương trình.
-
-![](https://image.ibb.co/c79nf5/Capture6.png)
-
-Nếu bạn không thể chạy chương trình,hãy chạy nó trong command-line máy tính các bạn 
-
-Windows 7/8
- 
-Nhấn **Start** , trong ô tìm kiếm nhấn tìm **Command-prompt**
-
-Windows 10
-
-Nhấn chuột phải vào **Start**,chọn **Command-prompt**
-
-Sau khi mở ra, bạn biên dịch chương trình trong thư mục Calculator/src/calculatormt/CalculatorMT.java
-
-Bấm lệnh javac Calculator.java để biên dịch
-
-Bấm lệnh java Calculator để chãy chương trình
 # Cú pháp
 1. CHỨC NĂNG
     Máy tính gồm có 3 giao diện chính tương đương với 3 mảng đó là:
