@@ -20,7 +20,7 @@ phải thụt vào 1 khoảng Tab so với dòng lệnh cấp cha.
 - Giữa các phép toán và toán hạng phải có khoảng trắng.
 - Sau dấu phẩy phải có 1 khoảng trắng (trường hợp truyền tham số cho hàm)
 ## IV. CHÚ THÍCH
-- Chú thích 1 đoạn: sử dụng cặp dấu /**….**/
+- Chú thích 1 đoạn: sử dụng cặp dấu /*…*/
 - Chú thích 1 dòng: sử dụng //
 - Tất cả các hàm tự tạo đều phải có chú thích phía trước theo cú pháp sau:
 
