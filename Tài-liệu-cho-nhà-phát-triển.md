@@ -20,6 +20,7 @@ Những gì chúng tôi đã làm được:
 Khi bạn gặp khó khăn trong việc phát triển phần mềm,hãy liên lạc với chúng tôi qua địa chỉ email:tranhieukk@gmail.com
 
 ##Bạn nên bắt đầu từ đâu?
+
 ### 1. Mô hình 3 lớp
 * Tìm hiểu mô hình 3 lớp một cách rõ ràng
 https://techtalk.vn/mo-hinh-3-lop-co-gi-hay.html
