@@ -1,6 +1,6 @@
 # Chức năng cũ:
 * Mode Tính toán cơ bản
-*Mode tính toán nâng cao:
+* Mode tính toán nâng cao:
 Tính lượng giác. 
 Logarit
 # Chức năng mới
